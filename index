@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Undangan Vespa Scooter Aren</title>
+<meta name="description" content="Undangan digital unik untuk komunitas Vespa Scooter Aren – kopdar & rolling city." />
+<meta property="og:title" content="Undangan – Vespa Scooter Aren" />
+<meta property="og:description" content="Yuk gabung kopdar & rolling city!" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+:root{
+--grain: radial-gradient(circle at 25% 10%, rgba(255,255,255,.07), transparent 40%),
+radial-gradient(circle at 80% 30%, rgba(255,255,255,.06), transparent 45%),
+radial-gradient(circle at 10% 80%, rgba(255,255,255,.05), transparent 40%);
+}
+body{font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;}
+.title{font-family:'Bebas Neue', cursive; letter-spacing: .5px}
+.texture:before{
+content:""; position:fixed; inset:0; pointer-events:none; mix-blend-mode:overlay;
+background-image:var(--grain);
+}
+/* Cetak rapi: jadikan ukuran mirip A5 */
+@media print{
+@page{ size: A5 portrait; margin: 10mm; }
+.noprint{ display:none !important; }
+body{ background: white !important; }
+}
+</style>
+</head>
+<body class="texture min-h-screen bg-gradient-to-br from-emerald-600 via-emerald-700 to-slate-900 text-emerald-50">
+<!--
+EDIT CEPAT (isi sesuai acara kamu):
+Ganti nilai di objek INV di bawah, lalu simpan.
+-->
+<script>
+const INV = {
+komunitas: "Vespa Scooter Aren",
+judulAcara: "Kopdar & Rolling City",
+tanggal: "Sabtu, 31 Agustus 2025",
+waktu: "Pukul 15.30 WIB s/d selesai",
+lokasiNama: "Titik Kumpul: Lapangan Aren Jaya",
+alamat: "Jl. Raya Aren No. 88, Tangerang",
+mapsLink: "https://maps.app.goo.gl/",
+dresscode: "Casual retro – helm & riding gear lengkap",
+biaya: "Gratis (patungan kopi opsional)",
+kontakNama: "Admin ASA",
+kontakWA: "+6281234567890",
+rsvpPesan: "Halo min, saya konfirmasi hadir untuk Kopdar Vespa Scooter Aren!",
+agenda: [
+{ jam: "15.30", nama: "Kumpul & Registrasi" },
+{ jam: "16.00", nama: "Rolling City Rute Aren – BSD" },
+{ jam: "17.30", nama: "Foto Bareng & Coffee Stop" },
+{ jam: "19.00", nama: "Pembagian Doorprize" }
+],
+hashtag: "#VespaScooterAren #KopdarASA",
+cover:
+"https://images.unsplash.com/photo-1533139502658-0198f920d8ae?q=80&w=1600&auto=format&fit=crop",
+};
+</script>
+
+
+<main id="app" class="mx-auto max-w-3xl px-4 py-8 md:py-14">
+<section class="relative rounded-3xl shadow-2xl ring-1 ring-white/10 overflow-hidden">
+<div class="absolute inset-0 opacity-30">
+<img id="cover" alt="Vespa cover" class="h-full w-full object-cover" />
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-black/10"></div>
+</div>
+
+
+<!-- HEADER -->
+<header class="relative p-6 md:p-10">
+<div class="flex items-center gap-3">
+<div class="bg-emerald-500/90 rounded-2xl p-3 ring-1 ring-white/30 shadow-lg">
+<!-- Minimal scooter icon -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-emerald-950">
+<path d="M8 17a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm13.5-5.5h-1.86l-2.2-4.64A2 2 0 0 0 15.64 6H12v2h3.64l1.43 3.02A5.01 5.01 0 0 0 13 14.5h-1.11A4.49 4.49 0 0 0 7.5 11H6a4.5 4.5 0 1 0 4.39 5.5H13a3 3 0 1 0 6 0h.5a1.5 1.5 0 1 0 0-3H19a7 7 0 0 1 2.5-2.5h0ZM19 17a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/>
+</svg>
+</div>
+<div>
+<p class="uppercase tracking-widest text-emerald-200 text-xs">Undangan Resmi</p>
+</html>
